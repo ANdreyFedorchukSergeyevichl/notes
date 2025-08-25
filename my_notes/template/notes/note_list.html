@@ -1,0 +1,7 @@
+<ul>
+    {% for note in notes %}
+    <li>
+        <a href="{% url 'note_detail',note.pk %}"></a>
+    </li>
+    {%endfor%}
+</ul>
